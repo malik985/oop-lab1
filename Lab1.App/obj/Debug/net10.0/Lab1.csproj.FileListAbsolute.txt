@@ -1,0 +1,14 @@
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/bin/Debug/net10.0/Lab1
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/bin/Debug/net10.0/Lab1.deps.json
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/bin/Debug/net10.0/Lab1.runtimeconfig.json
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/bin/Debug/net10.0/Lab1.dll
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/bin/Debug/net10.0/Lab1.pdb
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/obj/Debug/net10.0/Lab1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/obj/Debug/net10.0/Lab1.AssemblyInfoInputs.cache
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/obj/Debug/net10.0/Lab1.AssemblyInfo.cs
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/obj/Debug/net10.0/Lab1.csproj.CoreCompileInputs.cache
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/obj/Debug/net10.0/Lab1.dll
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/obj/Debug/net10.0/refint/Lab1.dll
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/obj/Debug/net10.0/Lab1.pdb
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/obj/Debug/net10.0/Lab1.genruntimeconfig.cache
+/Users/malikkrimi/Desktop/Lab 1/Lab1.App/obj/Debug/net10.0/ref/Lab1.dll
